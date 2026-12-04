@@ -1,6 +1,5 @@
-#  Nômade Turismo   -----//IGNORE O PROCESSO DE CONVERÇÃO DE SITE EM ANDAMENTO OBRIGADO//------
 
-﻿<html lang="pt-BR"><head>
+<html lang="pt-BR"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pizzaria Del Gatito - Início</title>
@@ -227,18 +226,3 @@
 
 
 </body></html>
-##  Contato
-
-Para dúvidas ou sugestões sobre o projeto, entre em contato através de:
-- GitHub: [@nobrecosta08](https://github.com/nobrecosta08)
-- Email: nobre.costa08@email.com
-
-##  Licença
-
-Este projeto está disponível para uso pessoal e comercial.
-
----
-
-**Desenvolvido com  para viajantes do mundo**
-
-Feito por [Nobre Costa](https://github.com/nobrecosta08) | 2026
