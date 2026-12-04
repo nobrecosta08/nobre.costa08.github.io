@@ -1,4 +1,4 @@
-#  Nômade Turismo
+#  Nômade Turismo   -----//IGNORE O PROCESSO DE CONVERÇÃO DE SITE EM ANDAMENTO OBRIGADO//------
 
 Bem-vindo ao **Nômade Turismo** - Sua plataforma definitiva para explorar o mundo e descobrir destinos incríveis!
 
