@@ -1,144 +1,232 @@
 #  Nômade Turismo   -----//IGNORE O PROCESSO DE CONVERÇÃO DE SITE EM ANDAMENTO OBRIGADO//------
 
-Bem-vindo ao **Nômade Turismo** - Sua plataforma definitiva para explorar o mundo e descobrir destinos incríveis!
+﻿<html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizzaria Del Gatito - Início</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
 
-##  Sobre o Projeto
-
-**Nômade Turismo** é um site moderno e responsivo dedicado a apresentar destinos turísticos exclusivos ao redor do mundo. Com design elegante e interface intuitiva, a plataforma oferece uma experiência imersiva para viajantes que buscam aventuras inesquecíveis.
-
-###  Características Principais
-
--  **Design Responsivo** - Funciona perfeitamente em desktop, tablet e mobile
--  **Performance Otimizada** - Carregamento rápido e suave
--  **Navegação Intuitiva** - Menu mobile com animações fluidas
--  **Mobile-First** - Desenvolvido com foco em dispositivos móveis
--  **Acessibilidade** - Estrutura semântica HTML5 e SEO otimizado
--  **Clean Code** - Código limpo, bem organizado e fácil de manter
-
-##  Estrutura do Projeto
-
-```
-nomade-turismo/
-├── index.html           # Página principal
-├── css/
-│   └── style.css        # Estilos responsivos (Flexbox, Grid, Media Queries)
-├── js/
-│   └── script.js        # Funcionalidades (Menu mobile, Scroll suave)
-└── img/                 # Imagens e ícones
-    ├── hero-bg.jpg      # Background da seção hero
-    ├── destino1.jpg     # Maldivas
-    ├── destino2.jpg     # Paris
-    └── destino3.jpg     # Machu Picchu
-```
-
-##  Paleta de Cores
-
-- **Primária**: `#d4a373` - Tom terroso/bege (Nômade)
-- **Escura**: `#1a1a1a` - Preto profundo
-- **Clara**: `#fefae0` - Bege claro
-- **Branco**: `#ffffff` - Branco puro
-
-##  Tecnologias Utilizadas
-
-- **HTML5** - Markup semântico
-- **CSS3** - Flexbox, CSS Grid, Media Queries
-- **JavaScript (Vanilla)** - Menu responsivo e interatividade
-- **Font Awesome 6** - Ícones modernos
-
-##  Responsividade
-
-O site utiliza **mobile-first approach** com breakpoints:
--  Mobile: até 768px
--  Desktop: 768px+
-
-##  Funcionalidades JavaScript
-
-### Menu Mobile
-- Toggle de menu com clique no ícone hamburger
-- Animação suave de entrada/saída
-- Ícone muda de hamburger (☰) para fechar (✕)
-- Fecha automaticamente ao clicar em um link
-
-### Scroll Suave
-- Navegação âncora com scroll smooth
-- Transição elegante entre seções
-
-## 
-   ```
-
-2. **Abra no navegador:**
-   - Clique duas vezes em `index.html` ou
-   - Use um servidor local (recomendado)
-
-3. **Servidor Local (Python 3):**
-   ```bash
-   python -m http.server 8000
-   ```
-   Acesse: `http://localhost:8000/nomade-turismo`
-
-## 📖 Seções do Site
-
-### 1. **Navbar Fixa**
-- Logo "NÔMADE TURISMO" com destaque em cor primária
-- Menu de navegação com links para seções
-- Botão "Fale Conosco"
-- Menu hamburger responsivo para mobile
-
-### 2. **Hero Section**
-- Background de imagem com overlay escuro
-- Título principal: "Sua próxima aventura começa aqui"
-- Subtítulo descritivo
-- CTA (Call-to-Action) para explorar destinos
-
-### 3. **Grid de Destinos**
-- 3 cards de destinos em destaque
-- Cards responsivos com imagens
-- Informações e botões "Saiba Mais"
-- Efeito hover elegante
-
-##  Personalização
-
-### Mudar Cores
-Edite as variáveis CSS em `css/style.css`:
-```css
-:root {
-    --primary: #d4a373;    /* Cor principal */
-    --dark: #1a1a1a;       /* Texto escuro */
-    --light: #fefae0;      /* Fundo claro */
-    --white: #ffffff;      /* Branco */
-}
-```
-
-### Adicionar Destinos
-Adicione novos cards no HTML:
-```html
-<div class="card">
-    <div class="card-img" style="background-image: url('img/novo-destino.jpg');"></div>
-    <div class="card-info">
-        <h3>Nome do Destino</h3>
-        <p>Descrição breve</p>
-        <a href="#" class="btn-card">Saiba Mais</a>
+  <!-- Cabeçalho -->
+  <header class="topo">
+    <div class="logo">Pizzaria Del Gatito</div>
+    <nav class="menu">
+      <a href="index.html" class="active">Início</a>
+      <a href="cardapio.html">Cardápio</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="pedido.html">Pedido</a>
+    </nav>
+    <div class="parceria-logo">
+      <span class="parceria-text">PARCERIAS</span>
+      <a href="parceria-lorena-acai.html" id="acaiLorenaBtn" class="parceria-link" title="Página da parceria Açaí Lorena">
+        <img src="img/produtos/logo açaí lorena.jpeg" alt="Açaí Lorena - Parceria">
+      </a>
     </div>
-</div>
-```
+    <div class="icones">
+      <input type="text" placeholder="Buscar..." class="buscar">
+      <a href="pedido.html" class="carrinho-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
 
-##  SEO Otimizado
+  <!-- Banner Rotativo -->
+  <section class="banner-carousel">
+    <div class="slides-container">
+      <div class="slide" data-index="0">
+        <img src="./img/produtos/pizza-frango.png" alt="Pizza de Frango com Catupiry"> 
+        <div class="banner-texto">
+          <h2>Frango com Catupiry e Cheddar</h2> 
+          <p>Massa leve, macia e deliciosa</p> 
+          <a href="cardapio.html#salgadas" class="btn">Peça Agora</a> 
+        </div>
+      </div>
 
-- Meta tags descritivas
-- Estrutura semântica HTML5
-- Open Graph pronto para social sharing
-- Viewport configurado para mobile
+      <div class="slide" data-index="1">
+        <img src="./img/produtos/pzz-margherita2.jpeg" alt="Pizza Margherita Artesanal">
+        <div class="banner-texto">
+          <h2>Margherita Artesanal</h2> 
+          <p>Manjericão fresco e massa de longa fermentação.</p> 
+          <a href="cardapio.html#salgadas" class="btn">Peça Agora</a> 
+        </div>
+      </div>
 
-##  Próximas Melhorias
+      <div class="slide" data-index="2">
+        <img src="./img/produtos/pizza-nutella.png" alt="Pizza Doce de Nutella">
+        <div class="banner-texto">
+          <h2>Novidade: Pizza Doce de Nutella</h2> 
+          <p>O melhor do cacau para adoçar sua noite.</p> 
+          <a href="cardapio.html#doces" class="btn">Peça Agora</a> 
+        </div>
+      </div>
+    </div>
+    
+    <button class="nav-btn prev">❮</button>
+    <button class="nav-btn next">❯</button>
+    
+    <div class="indicators">
+      <button class="indicator-btn active" data-index="0"></button>
+      <button class="indicator-btn" data-index="1"></button>
+      <button class="indicator-btn" data-index="2"></button>
+    </div>
+  </section>
 
-- [ ] Seção "Sobre Nós"
-- [ ] Formulário de contato funcional
-- [ ] Galeria de imagens expandida
-- [ ] Depoimentos de clientes
-- [ ] Blog de viagens
-- [ ] Sistema de agendamento
-- [ ] Dark Mode
+  <!-- Categorias -->
+  <div class="category-tabs">
+    <a href="cardapio.html#salgadas" class="tab">Pizzas Salgadas</a>
+    <a href="cardapio.html#doces" class="tab">Pizzas Doces</a>
+    <a href="cardapio.html#bebidas" class="tab">Bebidas</a>
+    <a href="cardapio.html#lanches" class="tab">Lanches</a>
+    <a href="cardapio.html#acai" class="tab">Açaí</a>
+  </div>
 
+  <!-- Conteúdo principal -->
+  <main>
+
+    
+    <h1>Bem-vindo à Pizzaria Del Gatito</h1>
+    
+
+    <section class="secao-produtos">
+            <h2>Produtos em Destaque</h2>
+            <div class="carrossel" id="carrossel-destaques">
+                    <div class="card-produto">
+                        <img src="./img/produtos/hamber1.png" alt="X-Burger Del Gatito">
+                        <h3>X-Burger Del Gatito</h3>
+                        <p class="price">R$ 25,00</p>
+                        <div class="card-actions">
+                            <button class="btn secondary ver-det">Detalhes</button>
+                            <button class="btn add-cart" onclick="addCarrinho(17)">Pedir</button>
+                        </div>
+                    </div>
+                
+                    <div class="card-produto">
+                        <img src="./img/produtos/hamber3.png" alt="X-Salada Duplo">
+                        <h3>X-Salada Duplo</h3>
+                        <p class="price">R$ 35,00</p>
+                        <div class="card-actions">
+                            <button class="btn secondary ver-det">Detalhes</button>
+                            <button class="btn add-cart" onclick="addCarrinho(18)">Pedir</button>
+                        </div>
+                    </div>
+                
+                    <div class="card-produto">
+                        <img src="./img/produtos/pzz-x-tudo.jpeg" alt="X-Tudo Mega">
+                        <h3>X-Tudo Mega</h3>
+                        <p class="price">R$ 40,00</p>
+                        <div class="card-actions">
+                            <button class="btn secondary ver-det">Detalhes</button>
+                            <button class="btn add-cart" onclick="addCarrinho(19)">Pedir</button>
+                        </div>
+                    </div>
+                
+                    <div class="card-produto">
+                        <img src="./img/produtos/hamber4.png" alt="Cheese Bacon">
+                        <h3>Cheese Bacon</h3>
+                        <p class="price">R$ 30,00</p>
+                        <div class="card-actions">
+                            <button class="btn secondary ver-det">Detalhes</button>
+                            <button class="btn add-cart" onclick="addCarrinho(20)">Pedir</button>
+                        </div>
+                    </div>
+                
+                    <div class="card-produto">
+                        <img src="./img/produtos/pzz 4 queijos.png" alt="Quatro Queijos">
+                        <h3>Quatro Queijos</h3>
+                        <p class="price">R$ 56,00</p>
+                        <div class="card-actions">
+                            <button class="btn secondary ver-det">Detalhes</button>
+                            <button class="btn add-cart" onclick="addCarrinho(3)">Pedir</button>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <section class="secao-produtos">
+            <h2>Mais Pedidos</h2>
+            <div class="cardapio-grid card-list" id="grid-mais-pedidos">
+                    <div class="card-produto">
+                        <img src="./img/produtos/pizza-calabresa.png" alt="Calabresa Especial">
+                        <h3>Calabresa Especial</h3>
+                        <p class="price">R$ 54,90</p>
+                        <div class="card-actions">
+                            <button class="btn secondary ver-det">Detalhes</button>
+                            <button class="btn add-cart" onclick="addCarrinho(1)">Pedir</button>
+                        </div>
+                    </div>
+                
+                    <div class="card-produto">
+                        <img src="./img/produtos/pizza-frango.png" alt="Frango com Catupiry">
+                        <h3>Frango com Catupiry</h3>
+                        <p class="price">R$ 58,90</p>
+                        <div class="card-actions">
+                            <button class="btn secondary ver-det">Detalhes</button>
+                            <button class="btn add-cart" onclick="addCarrinho(2)">Pedir</button>
+                        </div>
+                    </div>
+                
+                    <div class="card-produto">
+                        <img src="./img/produtos/pzz-margherita2.jpeg" alt="Margherita Especial">
+                        <h3>Margherita Especial</h3>
+                        <p class="price">R$ 58,50</p>
+                        <div class="card-actions">
+                            <button class="btn secondary ver-det">Detalhes</button>
+                            <button class="btn add-cart" onclick="addCarrinho(6)">Pedir</button>
+                        </div>
+                    </div>
+                
+                    <div class="card-produto">
+                        <img src="./img/produtos/pizza-nutella.png" alt="Nutella">
+                        <h3>Nutella</h3>
+                        <p class="price">R$ 62,00</p>
+                        <div class="card-actions">
+                            <button class="btn secondary ver-det">Detalhes</button>
+                            <button class="btn add-cart" onclick="addCarrinho(8)">Pedir</button>
+                        </div>
+                    </div>
+                </div>
+        </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-col">
+        <p>Navegação</p>
+        <p>Início</p>
+        <p>Cardápio</p>
+        <p>Sobre Nós</p>
+      </div>
+      <div class="footer-col">
+        <p>Contato</p>
+        <p>(11) 98765-4321</p>
+        <p>contato@delgatito.com.br</p>
+      </div>
+      <div class="footer-col">
+        <p>Siga-nos</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2025 Pizzaria Del Gatito — Sabor que faz ronronar.
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/produtos.js"></script>
+  <script src="js/carrinho.js"></script>
+  <script src="js/carrossel.js"></script>
+
+
+</body></html>
 ##  Contato
 
 Para dúvidas ou sugestões sobre o projeto, entre em contato através de:
